@@ -1,2 +1,2 @@
 # ESA-Pinata
-business page for pinata orders
+A business page for homemade pinata orders
